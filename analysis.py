@@ -1,15 +1,3 @@
-"""Project analysis of 52 brine-site images.
-
-Three representations are computed and visualized:
-  1. RGB color statistics (simple baseline)
-  2. Pretrained ResNet50 embeddings and intermediate feature maps
-  3. A small convolutional autoencoder trained on the images
-
-Run `python run.py` from the repository root. Images are read from
-data/images/ unless the IMAGE_DIR environment variable points elsewhere.
-Figures go to figures/; model weights, embeddings, and metrics go to results/.
-"""
-
 import base64
 import io
 import json

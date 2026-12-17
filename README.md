@@ -31,7 +31,7 @@ I used a variable (LATENT_CH) in the latent space at three different values to c
 ## Results 
 All data instructions are in [`data/README.md`](data/README.md)
 
-`src/preprocess.py`
+`python src/preprocess.py`
 
 The pre-trained ResNet-50 embeddings and subsequent PCA show visible concentrations and groupings, suggesting the model captures visual similarities beyond basic color information. Compared to the PCA of the RGB statistics, the embeddings are much less dispersed, and grouped according to interesting common forms. 
 

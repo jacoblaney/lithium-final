@@ -1,0 +1,11 @@
+# The original notebooks used Python 3.11.
+numpy==2.4.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+torch==2.15.0
+torchvision==0.29.2
+pandas==3.1.2
+plotly==7.2.0
+# Used for image preprocessing, not by run.py
+segmentation_models_pytorch==0.6.0

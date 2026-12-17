@@ -33,7 +33,7 @@ All data instructions are in \data/README.md
 
 The pre-trained ResNet-50 embeddings and subsequent PCA show visible concentrations and groupings, suggesting the model captures visual similarities beyond basic color information. Compared to the PCA of the RGB statistics, the embeddings are much less dispersed, and grouped according to interesting common forms. 
 
-![PCA projection of ResNet-50 embeddings showing similarities between lithium extraction sites](Figure%2013.png)
+![PCA projection of ResNet-50 embeddings showing similarities between lithium extraction sites](Figure%13.png)
 
 PCA in the pre-trained ResNet model shows groupings along similar compositions. Notably, the images with nodal graph-like landscapes are grouped together. Especially complex landscapes are outliers. There are some groupings of different images with vastly different colors but similar shapes. It is clear that this model is able to find similar features beyond what words can sometimes express. That it is, it groups images together that are not easily similar in description. This suggests that the model can be used to find relationships beneath what human's can express or readily notice, even with purely visual information. 
 
@@ -44,12 +44,12 @@ Examining intermediate activation maps shows that different images produce subst
 
 The autoencoder preserves large-scale spatial distributions and elements as particularly "visually constitutive," while finer details are lost. The loss of particularly striking vibrant colors in an otherwise dull landscape especially stuck out to me. This reveals that the autoencoder trains for reconstruction quite neutrally, while humans remember these striking yet small details as particularly distinctive and constitutive of the landscape. The training and validation images appeared interspersed throughout the PCA projections, suggesting that the model was not overfit. 
 
-![PCA projection of the autoencoder latent space, with blue indicating training data and orange indicating validation data](Screenshot%202026-12-15%20at%202.00.37%20PM.png)
+![PCA projection of the autoencoder latent space, with blue indicating training data and orange indicating validation data](Figure12.png)
 *Latent space PCA with LATENT_CH=8, blue = training; orange = validation*
 
 Together, these results suggest that visual similarity in extraction landscapes is not reducible to color alone, but is greatly determined by weighted emphasis on particular characteristics. Texture, spatial arrangements, surface patterns, and other combinations of visual characteristics also showed to contribute to how images are represented and grouped. A pre-trained model on a large, general dataset found similarities that were not "useful" to preserve for reconstruction due to size or similarity, but are particularly distinctive to a human eye. This, of course makes sense given the additional context of training, but reveals the uneven application of attention when visually understanding, remembering, and classifying an image in human brains, even when these specific characteristics are beneath conscious reasoning or classification. 
 
-![Feature activation maps, with yellow indicating stronger activity and purple indicating weaker activity](Figure%2011.png)
+![Feature activation maps, with yellow indicating stronger activity and purple indicating weaker activity](Figure%11.png)
 *Activation maps with yellow = stronger activity and purple = weaker activity*
 
 ## References

@@ -7,9 +7,9 @@ If you did not use AI, replace this template with a sentence saying so.
 
 ## [TODO: task]
 
-**Tool:** [TODO: name the tool and model, if known.]
+**Tool:** Claude Opus 5.5
 
-**Instructions:** [TODO: describe the task and the data, methods, comparisons, or outputs you specified.]
+**Instructions:** 
 
 **Checks:** [TODO: explain how you checked the result.]
 

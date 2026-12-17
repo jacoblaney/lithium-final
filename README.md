@@ -29,7 +29,7 @@ To emerge pixel-level similarity and "important" visual features rather than ana
 I used a variable (LATENT_CH) in the latent space at three different values to compare reconstruction results. The latent dimension was calculated by 14 x 14 x LATENT_CH where LATENT_CH = 8, 4, 2. Input images and their corresponding reconstructions were then compared at each of these levels visually. I also reduced these spaces to two dimensions using PCA and compared their similarities and distributions. 
 
 ## Results 
-All data instructions are in data/README.md
+All data instructions are in \data/README.md
 
 The pre-trained ResNet-50 embeddings and subsequent PCA show visible concentrations and groupings, suggesting the model captures visual similarities beyond basic color information. Compared to the PCA of the RGB statistics, the embeddings are much less dispersed, and grouped according to interesting common forms. 
 
